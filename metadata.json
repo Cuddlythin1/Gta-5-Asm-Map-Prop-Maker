@@ -1,0 +1,5 @@
+{
+  "name": "GTA V ASM Map Editor",
+  "description": "A web-based editor to create and modify prop maps for GTA V console scripts (XSC/CSC). Add props, set their coordinates and rotation, customize messages, and generate the complete ASM script.",
+  "requestFramePermissions": []
+}
